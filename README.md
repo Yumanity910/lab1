@@ -3,10 +3,13 @@
 <div align="center">
   
   # 1. Установка виртуальной машины:
+  <p> o	Создал новую виртуальную машину, выделив для нее 4 ГБ ОЗУ и 20 ГБ жесткого диска. </p>
   <img width="734" height="517" alt="1" src="https://github.com/user-attachments/assets/5b570fef-3ae7-4e39-9fe9-d99578cfd7a7" />
 
   
   # 2. Установка Debian:
+  <p> o	Скачал ISO-образ Debian и установил его на виртуальную машину. </p>
+  <p> o	Настроил основные параметры </p>
   <img width="518" height="391" alt="2" src="https://github.com/user-attachments/assets/bbcfcd96-5d66-4d3d-81d1-36dc6f0af655" />
 
   
