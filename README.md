@@ -39,21 +39,9 @@
   <img width="156" height="37" alt="11" src="https://github.com/user-attachments/assets/79307462-d8c2-423f-9fea-e7b8cf0a84f2" />
   <p>В файл с ключом, записал ключ-pub (замок) из хоста (который создал пару шагов назад)</p>
   <p>Установил права доступа к .shh директории и файлу с ключом-pub (для корректной работы)</p>
-  <img width="845" height="306" alt="12" src="https://github.com/user-attachments/assets/23cc2fcd-e16a-4ea4-83bc-e555739c3a43" />
-  <img width="371" height="46" alt="13" src="https://github.com/user-attachments/assets/1b7bb95e-852b-4ac7-8769-fb42652b820f" />
+  <img width="371" height="46" alt="13" src="https://github.com/user-attachments/assets/51eacbde-1b52-4924-85e4-e87e2868f2f2" />
+  <img width="845" height="306" alt="12" src="https://github.com/user-attachments/assets/7ce7409e-be19-4451-a5cf-3754aa111b03" />
   <div align="left">
-    <p><strong> "700 и 600" ? : </strong></p>
-    <p>1-ая цифра: Владелец файла</p>
-    <p>2-ая цифра: Группа в которую входит владелец файла</p>
-    <p>3-ая цифра: Остальные пользователи</p>
-    <p><strong> Обозначения: </strong></p>
-    <p>4 — Чтение (Read)</p>
-    <p>2 — Редактирование/Запись (Write)</p>
-    <p>1 —  Выполнение/Вход в папку (Execute)</p>
-    <p><strong> Формулы: </strong></p>
-    <p> Цифра 7 (4 + 2 + 1) : Можно Читать/Редакт/Выполнять </p>
-    <p> Цифра 6 (4 + 2) : Можно Читать и Редактировать </p>
-    <p> Для папки даем все, для файла с ключом запуск не требуеться (это не программа)</p>
   </div>
   <p>Вышел -> Вошел по ключу (пароль не потребовали)</p>
   <img width="556" height="211" alt="14" src="https://github.com/user-attachments/assets/8d1c361a-88dd-41a3-8aeb-99935d52688c" />
