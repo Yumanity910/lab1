@@ -38,10 +38,10 @@
   <p>По ключу:</p>
   <p>Создал ключ SSH по типу шифрования : ed25519</p>
   <img width="457" height="318" alt="10" src="https://github.com/user-attachments/assets/343e8e8e-93ce-405e-9687-99c95e18f254" />
-  <p>Создал директорию .shh для ключа (проверил что дир. создалась корректно)</p>
+  <p>Создал директорию .ssh для ключа (проверил что дир. создалась корректно)</p>
   <img width="156" height="37" alt="11" src="https://github.com/user-attachments/assets/79307462-d8c2-423f-9fea-e7b8cf0a84f2" />
   <p>В файл с ключом, записал ключ-pub (замок) из хоста (который создал пару шагов назад)</p>
-  <p>Установил права доступа к .shh директории и файлу с ключом-pub (для корректной работы)</p>
+  <p>Установил права доступа к .ssh директории и файлу с ключом-pub (для корректной работы)</p>
   <img width="371" height="46" alt="13" src="https://github.com/user-attachments/assets/51eacbde-1b52-4924-85e4-e87e2868f2f2" />
   <img width="845" height="306" alt="12" src="https://github.com/user-attachments/assets/7ce7409e-be19-4451-a5cf-3754aa111b03" />
   <div align="left">
