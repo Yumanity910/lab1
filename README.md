@@ -1,3 +1,3 @@
 <div aling="center">
-# *** 1. Установка работоспособности машины: ***
+*** 1. Установка работоспособности машины: ***
  <img width="734" height="517" alt="1" src="https://github.com/user-attachments/assets/ca5af659-fef0-4751-80c0-13922aa5bdc2" />
